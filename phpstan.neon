@@ -1,0 +1,10 @@
+includes:
+    - ./vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app/
+        - routes/
+
+    # O nível 5 já é suficiente para detectar views ausentes e métodos quebrados
+    level: 5
